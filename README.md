@@ -1,125 +1,149 @@
 # Hi, I'm **Iti Agrawal** 👋
 
-### 💻 Full Stack Developer • AI-Powered Applications • DSA
+### 💻 Software Developer | Full Stack | AI-Powered Applications | C++
 
 <p align="left">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&pause=1200&color=3B82F6&width=650&lines=Building+Full+Stack+Applications;Exploring+AI-powered+Products;Learning+Backend+Engineering;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&pause=1200&color=3B82F6&width=650&lines=Building+Full+Stack+Applications;Exploring+AI-powered+Products;Working+with+Backend+Systems;Learning+by+Building"/>
 </p>
 
 ---
 
 ## 💫 About Me
 
-I'm a Computer Science student at **SVNIT Surat** passionate about building modern web applications and exploring AI-driven products.
+I'm a Computer Science student at **SVNIT Surat**, interested in building practical software products and understanding how systems work under the hood.
 
-I enjoy creating projects that help me understand how systems work under the hood—from backend architecture to computer vision and intelligent applications.
+I enjoy working across the stack — from designing backend APIs and integrating AI models to building real-time applications and exploring systems programming.
 
-Currently focused on **Full Stack Development**, **Backend Engineering**, and **Data Structures & Algorithms**.
+Currently focused on **Backend Engineering, Full Stack Development, C++, and Data Structures & Algorithms**.
 
 ---
 
 ## 🛠 Tech Stack
 
-<p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cpp,python,js,react,nodejs,express,mongodb,firebase,tailwind,html,css,git,github,linux"/>
+</p>
 
-<a href="https://isocpp.org/">
-<img src="https://skillicons.dev/icons?i=cpp" />
-</a>
+**AI & Machine Learning**
 
-<a href="https://www.python.org/">
-<img src="https://skillicons.dev/icons?i=python" />
-</a>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv"/>
+</p>
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-<img src="https://skillicons.dev/icons?i=js" />
-</a>
+**Tools & Platforms**
 
-<a href="https://react.dev">
-<img src="https://skillicons.dev/icons?i=react" />
-</a>
-
-<a href="https://nextjs.org">
-<img src="https://skillicons.dev/icons?i=nextjs" />
-</a>
-
-<a href="https://nodejs.org">
-<img src="https://skillicons.dev/icons?i=nodejs" />
-</a>
-
-<a href="https://expressjs.com">
-<img src="https://skillicons.dev/icons?i=express" />
-</a>
-
-<a href="https://www.mongodb.com">
-<img src="https://skillicons.dev/icons?i=mongodb" />
-</a>
-
-<a href="https://tailwindcss.com">
-<img src="https://skillicons.dev/icons?i=tailwind" />
-</a>
-
-<a href="https://firebase.google.com">
-<img src="https://skillicons.dev/icons?i=firebase" />
-</a>
-
-<a href="https://git-scm.com">
-<img src="https://skillicons.dev/icons?i=git" />
-</a>
-
-<a href="https://github.com">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://vercel.com">
-<img src="https://skillicons.dev/icons?i=vercel" />
-</a>
-
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vscode,postman,vercel"/>
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 Resolve AI
+### 🛡️ [LinkGuard – Phishing URL & Malicious Link Scanner](https://github.com/iti-0607/linkguard)
 
-AI-powered customer support platform featuring intelligent conversations, chat history, and a modern dashboard.
+A full-stack security application that analyzes URLs to identify phishing, malware, and suspicious links using Machine Learning and heuristic-based detection.
 
-**Tech:** React • Node.js • Express • MongoDB
+- XGBoost classification model exported to ONNX for native Node.js inference.
+- Hybrid ML + heuristic-based URL risk scoring.
+- JWT authentication and email OTP verification.
+- Community threat reporting, scan history and analytics dashboard.
 
----
-
-### 😴 Driver Drowsiness Detection System
-
-A computer vision application that detects driver fatigue in real time and alerts the driver to improve road safety.
-
-**Tech:** Python • OpenCV
+**Tech:** React • Node.js • Express • MongoDB • Python • XGBoost • ONNX
 
 ---
 
-### 🌿 Version Control System *(Currently Building)*
+### 📡 [SignalDesk – AI-Powered Equity Research Platform](https://github.com/iti-0607/signal-desk)
 
-Building a lightweight Git-inspired version control system from scratch to understand commits, hashing, snapshots, and branching internally.
+An autonomous multi-agent AI research platform designed to analyze Indian equities using market data, financial statements and news.
+
+- Multi-agent research with Bull, Bear and Risk analysts.
+- Adversarial debate and AI-generated investment research.
+- Hybrid security gate for filtering untrusted information.
+- Risk-managed paper portfolio and market stress simulation.
+
+**Tech:** Python • Multi-Agent AI • Financial Data • Security Engineering
+
+*Educational research and paper-portfolio simulation.*
+
+---
+
+### 🎥 [Videon – Real-Time Video Conferencing Platform](https://github.com/iti-0607/Videon)
+
+A full-stack video conferencing platform built around real-time communication and peer-to-peer media streaming.
+
+- WebRTC-based video and audio communication.
+- Socket.IO for real-time signaling and communication.
+- React-based frontend with Node.js and Express backend.
+
+**Tech:** React • Node.js • Express • MongoDB • Socket.IO • WebRTC
+
+---
+
+### 🤖 [ResolveAI – AI-Powered Customer Support Platform](https://github.com/iti-0607/Resolve-AI)
+
+An intelligent customer support platform that uses Google Gemini to understand customer queries, analyze conversations and automate support ticket generation.
+
+- Context-aware AI chatbot.
+- Automatic issue classification and priority prediction.
+- Customer emotion detection and department routing.
+- Ticket management dashboard and analytics.
+
+**Tech:** React • Node.js • Express • Firebase Firestore • Gemini API
+
+---
+
+### ⚙️ [eSim Tool Manager](https://github.com/iti-0607/esim-tool-manager)
+
+A Python-based utility designed to automate dependency checking and tool management for eSim development environments.
+
+- Checks required development tools and dependencies.
+- Helps manage tool installation and environment setup.
+- Works with Linux-based development workflows.
+
+**Tech:** Python • Linux • Ubuntu • Automation
+
+---
+
+### 🚗 [Driver Drowsiness Detection System](https://github.com/iti-0607/Driver-Drowsiness-Detection-System)
+
+A real-time driver monitoring system combining computer vision and deep learning to detect fatigue-related facial behaviour.
+
+- MobileNetV2-based classification.
+- Facial landmark detection using MediaPipe.
+- Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR).
+- Temporal analysis and audio alerts.
+
+**Tech:** Python • TensorFlow • OpenCV • MediaPipe • MobileNetV2
+
+---
+
+### 🔧 Version Control System *(Currently Building)*
+
+Building a lightweight Git-inspired version control system from scratch to understand how version control works internally.
+
+Exploring commits, hashing, snapshots, repository management and branching.
 
 **Tech:** C++
 
 ---
 
-## 📚 Currently
+## 📚 Currently Exploring
 
-* 🚀 Building a Version Control System
-* ⚙️ Learning Backend Engineering & System Design
-* 🧩 Solving Data Structures & Algorithms
-* 🤖 Exploring AI integration in web applications
+- ⚙️ Backend Engineering & System Design
+- 🧩 Data Structures & Algorithms
+- 💻 C++ and Systems Programming
+- 🌐 Real-Time Applications & Distributed Systems
+- 🤖 AI Integration in Software Products
 
 ---
 
-## 📫 Connect
+## 📫 Connect With Me
 
-<p>
+<p align="left">
 <a href="https://www.linkedin.com/in/itiagrawal2007">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="mailto:itiagrawal01@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
