@@ -118,26 +118,6 @@ A real-time driver monitoring system combining computer vision and deep learning
 
 ---
 
-### 🔧 Version Control System *(Currently Building)*
-
-Building a lightweight Git-inspired version control system from scratch to understand how version control works internally.
-
-Exploring commits, hashing, snapshots, repository management and branching.
-
-**Tech:** C++
-
----
-
-## 📚 Currently Exploring
-
-- ⚙️ Backend Engineering & System Design
-- 🧩 Data Structures & Algorithms
-- 💻 C++ and Systems Programming
-- 🌐 Real-Time Applications & Distributed Systems
-- 🤖 AI Integration in Software Products
-
----
-
 ## 📫 Connect With Me
 
 <p align="left">
